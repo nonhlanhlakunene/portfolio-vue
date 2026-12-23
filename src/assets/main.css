@@ -456,12 +456,21 @@ section {
   border-color: var(--border-light);
 }
 
+.project-screenshot {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--background);
+  margin-bottom: 8px;
+}
+
 .project-screenshot img {
   width: 100%;
-  border-radius: 12px;
-  margin-bottom: 8px;
-  height: 250px;
-  object-fit: cover;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  display: block;
   border: 1px solid var(--border-light);
 }
 
