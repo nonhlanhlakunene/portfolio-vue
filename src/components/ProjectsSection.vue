@@ -1,14 +1,14 @@
 <script setup>
 const projects = [
   {
-    title: "GearTrail",
-    tech: "HTML · CSS",
-    image: "/images/Screenshot 2026-06-25 112547.jpg",
-    alt: "GearTrail landing page",
+    title: "ModernTech HR Dashboard",
+    tech: "HTML · CSS · JavaScript",
+    image: "/images/ModernTech Employee Data Dashboard.png",
+    alt: "ModernTech HR Dashboard",
     description:
-      "A premium landing page built for an outdoor exploration brand featuring a high-impact hero section, clean typography, and seamless layout design.",
-    github: "https://github.com/nonhlanhlakunene/the-gear-trail",
-    live: "https://nonhlanhlakunene.github.io/the-gear-trail/",
+     "A collaborative HR management dashboard built by a team of four. I developed the Employee Data Management feature, implementing CRUD operations, Local Storage persistence, employee search and filtering, modal forms, and responsive layouts.",
+    github: "https://github.com/nonhlanhlakunene/moderntech-hr-dashboard",
+    live: "https://nonhlanhlakunene.github.io/moderntech-hr-dashboard/",
   },
   {
     title: "The Flow Gallery",
@@ -21,15 +21,14 @@ const projects = [
     live: "https://nonhlanhlakunene.github.io/the-flow-gallery/",
   },
   {
-    title: "Scented Co.",
-    tech: "HTML · Bootstrap",
+    title: "WordPress",
+    tech: "WordPress · Astra · Elementor · Formspree",
     image:
-      "https://s3.amazonaws.com/shecodesio-production/uploads/files/000/180/563/original/Screenshot_2026-06-19_125922.png?1781866770",
-    alt: "Scented Co. website",
+      "/images/Cream Portfolio Homepage with Maroon Accents.png",
+    alt: "Personal WordPress portfolio website",
     description:
-      "A multi-page candle store built using Bootstrap. Features a product grid, image carousel, contact form and smooth scroll animations, styled entirely with Bootstrap, no external CSS.",
-    github: "https://github.com/nonhlanhlakunene/lca-html-css-exercises/tree/week2-html-css-ex-04",
-    live: "https://nonhlanhlakunene.github.io/lca-html-css-exercises/",
+      "A personal developer portfolio built with WordPress, Astra and Elementor. Features a responsive one-page layout, section navigation, project showcases and a functional contact form integrated with Formspree. Deployed and hosted using Wasmer.",
+    live: "https://myportfolio-nonhlanhla.wasmer.app/",
   },
 ];
 </script>
