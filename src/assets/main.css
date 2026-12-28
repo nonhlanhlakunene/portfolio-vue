@@ -509,8 +509,13 @@ section {
 
 .about-img img {
   width: 100%;
-  height: auto;
-  filter: grayscale(0.8);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  border-radius: 24px;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-lg);
 }
 
 .about-illustration {
@@ -902,6 +907,11 @@ footer {
     text-align: center;
   }
 
+  .about-img {
+  width: 60%;
+  max-width: 260px;
+}
+
   /* Projects */
   .projects-grid {
     flex-direction: column;
@@ -1094,9 +1104,7 @@ body.light .theme-toggle-btn .sun-icon {
   transform: rotate(0deg);
 }
 
-body.light #about .about-img img {
-  filter: grayscale(0.2);
-}
+
 
 body.light .form-group input,
 body.light .form-group textarea {

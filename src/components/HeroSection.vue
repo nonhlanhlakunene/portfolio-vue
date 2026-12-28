@@ -8,7 +8,7 @@
 
                 
                 <p class="hero-description">
-                    Based in Cape Town, South Africa. build web applications and care about how things work behind the screen as well as how they look.
+                    Based in Cape Town, South Africa. I build web applications and care about how things work behind the screen as well as how they look.
                 </p>
 
                 <div class="hero-button">
